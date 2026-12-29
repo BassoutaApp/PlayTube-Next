@@ -1,1 +1,6 @@
-{"apkUrl":"https://github.com/BassoutaApp/PlayTube-Next/releases/download/v4.6/playtube-v4.6.apk","notes":"إصلاح رسائل ربط Google، حذف مفتاح الربط البديل، وإشعار ما الجديد داخل التطبيق.","mandatory":false,"versionCode":29,"versionName":"4.6"}
+{
+  "versionCode": 30,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/BassoutaApp/PlayTube-Next/releases/download/v4.7/playtube-v4.7.apk",
+  "notes": "إصدار جديد 4.7 مع تحسينات في الأداء والاستقرار وتجربة الاستخدام. New 4.7 release with performance, stability, and user-experience improvements."
+}
