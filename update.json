@@ -1,6 +1,1 @@
-{
-  "versionCode": 31,
-  "versionName": "4.8",
-  "apkUrl": "https://github.com/BassoutaApp/PlayTube-Next/releases/download/v4.8/playtube-v4.8.apk",
-  "notes": "إصدار جديد 4.8 مع تحسينات في الأداء والاستقرار وتجربة الاستخدام. New 4.8 release with performance, stability, and user-experience improvements."
-}
+{"apkUrl":"https://github.com/BassoutaApp/PlayTube-Next/releases/download/v4.9/playtube-v4.9.apk","notes":"إصلاح تنقّل جهاز التحكم على التلفاز: التركيز يبدأ على قسم التنقل السفلي بحلقة واضحة، والأسهم تنقلك بين الأقسام والشرائح والبطاقات، وOK يفتح القسم المحدد، والرجوع يعيدك للرئيسية أولًا. يعمل أيضًا على صناديق التلفاز التي لا تعرّف نفسها كـAndroid TV. التحديثات من مستودع GitHub الرسمي BassoutaApp/PlayTube-Next.","versionCode":32,"versionName":"4.9"}
